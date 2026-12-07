@@ -1,0 +1,278 @@
+{
+  "main": {
+    "id": "bcfe0d3ad97a3887",
+    "type": "split",
+    "children": [
+      {
+        "id": "73faae8833523735",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c6d6cd187e0ef11",
+            "type": "leaf",
+            "state": {
+              "type": "mindmap-nextgen-plugin",
+              "state": {},
+              "icon": "dot-network",
+              "title": "Asset Pricing"
+            }
+          },
+          {
+            "id": "b9e1d504eb5d240c",
+            "type": "leaf",
+            "state": {
+              "type": "mindmap-nextgen-plugin",
+              "state": {},
+              "icon": "dot-network",
+              "title": "Derivatives"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cba6e3254d9a7dc2",
+    "type": "split",
+    "children": [
+      {
+        "id": "62ddd3a7115e202d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9e3742ca34c2d545",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "3827f7e6597c7d88",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "ee64df2463759b6c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 208.5
+  },
+  "right": {
+    "id": "ef8f7f725553eea6",
+    "type": "split",
+    "children": [
+      {
+        "id": "1d6043425628e666",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ec1bdd8d5083cfee",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Derivatives.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Derivatives 的反向链接列表"
+            }
+          },
+          {
+            "id": "8d07c5fa8e8c607e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Derivatives.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Derivatives 的出链列表"
+            }
+          },
+          {
+            "id": "298132cb2bb20b23",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "9b9a4860c000fd90",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "feaa4756ca4662a3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Derivatives.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Derivatives 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "floating": {
+    "id": "32e875444b087c39",
+    "type": "floating",
+    "children": [
+      {
+        "id": "ab6c1761cc4c4662",
+        "type": "window",
+        "children": [
+          {
+            "id": "fe322dd353494004",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "8c59fe6afa4a5891",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Asset Pricing.md",
+                    "mode": "source",
+                    "source": true
+                  },
+                  "icon": "lucide-file",
+                  "title": "Asset Pricing"
+                }
+              },
+              {
+                "id": "424cd7cdba3616ce",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Derivatives.md",
+                    "mode": "source",
+                    "source": true
+                  },
+                  "icon": "lucide-file",
+                  "title": "Derivatives"
+                }
+              }
+            ],
+            "currentTab": 1
+          }
+        ],
+        "direction": "vertical",
+        "x": 827,
+        "y": 407,
+        "width": 470,
+        "height": 497,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "5c6d6cd187e0ef11",
+  "lastOpenFiles": [
+    "Derivatives.md.tmp.54328.1134e1a9fc20",
+    "Derivatives.md.tmp.54328.7f5e28355866",
+    "Derivatives.md.tmp.54328.c440daf171d6",
+    "Pasted image 20261207004902.png",
+    "Pasted image 20261207004820.png",
+    "Pasted image 20261207004724.png",
+    "Asset Pricing.md",
+    "Derivatives.md",
+    "Derivatives.md.tmp.54328.6f96f6f71f45",
+    "Derivatives.md.tmp.54328.1e1f444b42fb",
+    "Pasted image 20261206004906.png",
+    "Pasted image 20261206004848.png",
+    "Pasted image 20261206001155.png",
+    "Derivatives.md.tmp.54328.a73255ad04a9",
+    "Pasted image 20261205235804.png",
+    "Derivatives.md.tmp.54328.523c43b8e411",
+    "Derivatives.md.tmp.54328.53e9b79eb9aa",
+    "Pasted image 20261205235405.png",
+    "Derivatives.md.tmp.54328.b79a37a7152c",
+    "Pasted image 20261205234935.png",
+    "Derivatives.md.tmp.54328.182b820e3064",
+    "Pasted image 20261205234639.png",
+    "Claude.md",
+    "Asset Pricing.md.tmp.54328.c7fe78c72b80",
+    "欢迎.md",
+    "未命名.canvas",
+    "2026-11-17.md"
+  ]
+}
